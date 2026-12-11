@@ -1,0 +1,20 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-11T19:31:28.501787+00:00",
+      "input_tokens": 57893,
+      "output_tokens": 0,
+      "files": 2,
+      "note": "first build, 1 subagent; total subagent tokens (in/out not split); corrected after the fact, originally recorded as 0"
+    },
+    {
+      "date": "2026-12-11T19:43:33.132719+00:00",
+      "input_tokens": 401349,
+      "output_tokens": 0,
+      "files": 2,
+      "note": "rebuild, 4 subagents (103012+100205+98958+99174); total subagent tokens, in/out not split"
+    }
+  ],
+  "total_input_tokens": 459242,
+  "total_output_tokens": 0
+}
