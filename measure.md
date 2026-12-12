@@ -4,6 +4,20 @@
 | 10 · דרך הגרף | 38600 | 48400 | 9800 |
 | 10ב · גרף, תקציב 4000 | 38600 | 51800 | 13200 |
 
+## השאלות שנמדדו
+
+לפני כל מדידה הורצו `/clear` וקריאה של `/context`.
+
+**מדידה 9:**
+
+> Answer using only kg-a/countries.xlsx and kg-b/nobel.xlsx. Do not touch any graphify-out folder. Which 5 countries have the most Nobel laureates per million inhabitants? Show the 5 numbers, and report any country with a missing population instead of guessing.
+
+**מדידה 10:**
+
+> Answer using only the two knowledge graphs. Run exactly these two commands and do not open any .xlsx file: graphify query "Nobel laureates by country" --graph kg-b/graphify-out/graph.json ; graphify query "population by country" --graph kg-a/graphify-out/graph.json . Which 5 countries have the most Nobel laureates per million inhabitants? Show the 5 numbers and say explicitly what data was missing from the subgraphs.
+
+**מדידה 10ב:** כמו מדידה 10, עם `--budget 4000` בשתי הפקודות, ובלי קריאה של `graphify-out/converted`.
+
 ## תשובה 9
 
 Laureates per million inhabitants, from `kg-a/countries.xlsx` (population) and `kg-b/nobel.xlsx` (ByCountry):
@@ -71,3 +85,5 @@ I can't give the 5 numbers. The two subgraphs contain no laureate counts and no 
 I stuck to the constraint and did not open any `.xlsx` or `graphify-out/converted` file. Raising the budget would not fix this, because the graphs don't hold the numbers in the first place. To get the answer, the extraction would need to put the per-country counts and populations on nodes, or reading the converted sheets would have to be allowed.
 
 הערת תיקון: הנתונים קיימים ב-`graph.json` (אוכלוסייה ב-A, ספירות זוכים ב-B), והם היו חסרים רק בפלט השאילתה.
+
+הערת תיקון נוספת: הדוגמה "Czech Republic" מול "Czechia" בתשובה 10ב שגויה. בשני קובצי `graph.json` התווית היא `Czech Republic`. התשובה עצמה מובאת כפי שנכתבה.

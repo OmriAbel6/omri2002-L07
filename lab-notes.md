@@ -22,7 +22,7 @@
 | Congo, Democratic Republic | Democratic Republic of the Congo | 1 |
 | Myanmar (Burma) | Myanmar | 0 |
 
-Tu Youyou מופיע/ה בשתי הרשימות של סין ונספר/ת פעם אחת, ולכן יש בקובץ 5 שורות של China ולא 6.
+השם Tu Youyou מופיע בשתי הרשימות של סין ונספר פעם אחת, ולכן יש בקובץ 5 שורות של China ולא 6.
 
 ### השמטות מגיליון ByCountry
 
@@ -72,75 +72,7 @@ Taiwan נשאר בגיליון, אבל תא המספר שלו ריק, כי בו�
 | tblInfo | Info | A1:C255 | 254 |
 | tblSources | Sources | A1:C4 | 3 |
 
-## 3. נתונים לבדיקה מול ויקיפדיה
-
-| נתון | ערך בקובץ | קובץ וגיליון | בדיקה |
-|---|---|---|---|
-| אוכלוסיית ישראל | 10,310,300 (נכון ל־31 Oct 2026) | countries.xlsx, גיליון Population | בוויקיפדיה: ___ |
-| שטח צרפת בקמ"ר | 643,801 | countries.xlsx, גיליון Area | בוויקיפדיה: ___ |
-| מספר חתני פרס נובל של שוודיה | 34 | nobel.xlsx, גיליון ByCountry | בוויקיפדיה: ___ |
-
-## החלטות מחקריות
-
-### Renamings
-
-**ByCountry (all years)**
-
-| Original Wikipedia name | Name in file | Laureates affected |
-|---|---|---|
-| Russia/ USSR | Russia | 30 |
-| Czechia | Czech Republic | 6 |
-| East Timor | Timor-Leste | 2 |
-
-**Laureates (2000 to today)**
-
-| Original Wikipedia name | Name in file | Laureates affected |
-|---|---|---|
-| Russia and Soviet Union | Russia | 9 |
-| Czechia | Czech Republic | 1 |
-| East Timor | Timor-Leste | 0 |
-| China, People's Republic of | China | 3 |
-| China, Republic of | China | 3 |
-| Congo, Democratic Republic | Democratic Republic of the Congo | 1 |
-| Myanmar (Burma) | Myanmar | 0 |
-
-The two China entries share Tu Youyou, so China has 5 rows, not 6.
-
-### Exclusions
-
-| Original Wikipedia name | Name in file | Laureates affected |
-|---|---|---|
-| Hong Kong | excluded from ByCountry (not in Info) | 1 |
-| Tibet | excluded from ByCountry (not in Info) | 1 |
-| Yugoslavia | excluded from ByCountry (not in Info) | 1 |
-
-Taiwan is kept in ByCountry, but its count is blank because Wikipedia gives a range, "1–6".
-
-### The 7 organisations
-
-These are in the Laureates sheet with a blank country, because Wikipedia's country lists give none:
-
-| Organisation | Year |
-|---|---|
-| United Nations | 2001 |
-| International Atomic Energy Agency | 2005 |
-| Grameen Bank | 2006 |
-| Intergovernmental Panel on Climate Change | 2007 |
-| European Union | 2012 |
-| International Campaign to Abolish Nuclear Weapons | 2017 |
-| World Food Programme | 2020 |
-
-I didn't change any files.
-
-## ערכים מקובצי ה-xlsx
-
-| נתון | ערך | קובץ וגיליון |
-|---|---|---|
-| אוכלוסיית ישראל | 10,310,300 | countries.xlsx, גיליון Population |
-| שטח צרפת בקמ"ר | 643,801 | countries.xlsx, גיליון Area |
-| מספר חתני פרס נובל של שוודיה | 34 | nobel.xlsx, גיליון ByCountry |
-
-## אימות ידני מול ויקיפדיה (11.12.2026)
+## 3. אימות ידני מול ויקיפדיה (11.12.2026)
 
 | נתון | בקובץ | בוויקיפדיה | תואם |
 |---|---|---|---|
@@ -148,7 +80,7 @@ I didn't change any files.
 | שטח צרפת בקמ"ר | 643,801 | 643,801 | כן |
 | מספר חתני פרס נובל של שוודיה | 34 | 34 | כן |
 
-## בנייה מחדש של גרף A
+## 4. בנייה מחדש של גרף A
 
 **הבנייה הראשונה (kg-a, 11.12.2026):**
 
@@ -191,4 +123,4 @@ I didn't change any files.
 
 **בעיית הדה-דופליקציה (ג'יבוטי ולוקסמבורג):** במיזוג הראשון נוצרו רק 237 צמתי מדינות. הדה-דופליקציה של graphify מיזגה לפי תווית, ולג'יבוטי ולוקסמבורג יש אותו שם כמו הבירה שלהן. צומת המדינה נבלע בצומת הבירה ואיבד את התכונות שלו. התיקון: בנייה מחדש עם האפשרות `dedup=False` של graphify, ששומרת צמתים עם מזהים שונים בנפרד. לא נכתב סקריפט מותאם. אחרי התיקון יש 239 צמתי מדינות, ו-7 צמתים נוספים בסך הכול (504 ← 511).
 
-**הערות:** ההיפר-קשת היחידה של הבנייה הראשונה (שלושת הגיליונות המחוברים לפי Country) לא קיימת בבנייה החדשה, כי לא ביקשתי היפר-קשתות. גיבוי של `graph.json` הראשון נשמר בתיקיית ה-scratchpad של הסשן.
+**הערות:** ההיפר-קשת היחידה של הבנייה הראשונה (שלושת הגיליונות המחוברים לפי Country) לא קיימת בבנייה החדשה, כי לא ביקשתי היפר-קשתות. ה-`graph.json` של הבנייה הראשונה לא נשמר במאגר.
