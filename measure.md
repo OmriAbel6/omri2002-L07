@@ -46,6 +46,8 @@ I can't give you the 5 countries or their numbers. The two subgraphs don't conta
 - Rerun the population query with `--budget 18539` to get all 507 nodes. That may expose population values if they're stored in the graph. The Nobel graph would still lack counts.
 - Allow me to read the `.xlsx` files, or the converted markdown under `graphify-out/converted/`. That's the only reliable source for the numbers.
 
+הערת תיקון: הנתונים קיימים ב-`graph.json` (אוכלוסייה ב-A, ספירות זוכים ב-B), והם היו חסרים רק בפלט השאילתה.
+
 ## תשובה 10ב
 
 I can't give the 5 numbers. The two subgraphs contain no laureate counts and no population figures, so any ranking would be made up.
@@ -67,3 +69,5 @@ I can't give the 5 numbers. The two subgraphs contain no laureate counts and no 
 4. Any link between the two graphs. A country in kg-a and the same country in kg-b have no shared key, so even with numbers a join would have to match names by hand (for example "Czech Republic" against "Czechia").
 
 I stuck to the constraint and did not open any `.xlsx` or `graphify-out/converted` file. Raising the budget would not fix this, because the graphs don't hold the numbers in the first place. To get the answer, the extraction would need to put the per-country counts and populations on nodes, or reading the converted sheets would have to be allowed.
+
+הערת תיקון: הנתונים קיימים ב-`graph.json` (אוכלוסייה ב-A, ספירות זוכים ב-B), והם היו חסרים רק בפלט השאילתה.
