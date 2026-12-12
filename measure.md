@@ -1,24 +1,24 @@
 | מדידה | לפני | אחרי | הפרש |
 |---|---|---|---|
-| 9 · קריאה ישירה | 38600 | 46200 | 7600 |
-| 10 · דרך הגרף | 38600 | 48400 | 9800 |
-| 10ב · גרף, תקציב 4000 | 38600 | 51800 | 13200 |
+| קריאה ישירה (מדידה 9) | 38600 | 46200 | 7600 |
+| דרך הגרף (מדידה 10) | 38600 | 48400 | 9800 |
+| דרך הגרף בתקציב 4000 (מדידה 10ב) | 38600 | 51800 | 13200 |
 
 ## השאלות שנמדדו
 
 לפני כל מדידה הורצו `/clear` וקריאה של `/context`.
 
-**מדידה 9:**
+**קריאה ישירה (מדידה 9):**
 
 > Answer using only kg-a/countries.xlsx and kg-b/nobel.xlsx. Do not touch any graphify-out folder. Which 5 countries have the most Nobel laureates per million inhabitants? Show the 5 numbers, and report any country with a missing population instead of guessing.
 
-**מדידה 10:**
+**דרך הגרף (מדידה 10):**
 
 > Answer using only the two knowledge graphs. Run exactly these two commands and do not open any .xlsx file: graphify query "Nobel laureates by country" --graph kg-b/graphify-out/graph.json ; graphify query "population by country" --graph kg-a/graphify-out/graph.json . Which 5 countries have the most Nobel laureates per million inhabitants? Show the 5 numbers and say explicitly what data was missing from the subgraphs.
 
-**מדידה 10ב:** כמו מדידה 10, עם `--budget 4000` בשתי הפקודות, ובלי קריאה של `graphify-out/converted`.
+**דרך הגרף בתקציב 4000 (מדידה 10ב):** כמו מדידה 10, עם `--budget 4000` בשתי הפקודות, ובלי קריאה של `graphify-out/converted`.
 
-## תשובה 9
+## קריאה ישירה (מדידה 9)
 
 Laureates per million inhabitants, from `kg-a/countries.xlsx` (population) and `kg-b/nobel.xlsx` (ByCountry):
 
@@ -35,7 +35,7 @@ Laureates per million inhabitants, from `kg-a/countries.xlsx` (population) and `
 - **Close to the cutoff:** Luxembourg (2.89) and Austria (2.71) are just behind Switzerland.
 - **Small populations:** The top three are tiny, so a single laureate moves their rate a lot.
 
-## תשובה 10
+## דרך הגרף (מדידה 10)
 
 I can't give you the 5 countries or their numbers. The two subgraphs don't contain the data needed to compute them, and I won't invent figures. I ran exactly the two commands and opened no `.xlsx` file.
 
@@ -62,7 +62,7 @@ I can't give you the 5 countries or their numbers. The two subgraphs don't conta
 
 הערת תיקון: הנתונים קיימים ב-`graph.json` (אוכלוסייה ב-A, ספירות זוכים ב-B), והם היו חסרים רק בפלט השאילתה.
 
-## תשובה 10ב
+## דרך הגרף בתקציב 4000 (מדידה 10ב)
 
 I can't give the 5 numbers. The two subgraphs contain no laureate counts and no population figures, so any ranking would be made up.
 
